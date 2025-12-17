@@ -1,0 +1,72 @@
+<html>
+<body>
+<pre>
+<h1>µVision Build Log</h1>
+<h2>Tool Versions:</h2>
+IDE-Version: ¦ÌVision V5.43.1.0
+Copyright (C) 2025 ARM Ltd and ARM Germany GmbH. All rights reserved.
+License Information: 111 dlx, 111, LIC=47GU5-GSEBZ-30MNC-7C2K6-2RW7L-IBXCN
+ 
+Tool Versions:
+Toolchain:       MDK-ARM Plus  Version: 5.43.0.0
+Toolchain Path:  D:\Software\Keil MDK\ARM\ARMCLANG\Bin
+C Compiler:      ArmClang.exe V6.24
+Assembler:       Armasm.exe V6.24
+Linker/Locator:  ArmLink.exe V6.24
+Library Manager: ArmAr.exe V6.24
+Hex Converter:   FromElf.exe V6.24
+CPU DLL:         SARMCM3.DLL V5.43.0.0
+Dialog DLL:      DCM.DLL V1.17.5.0
+Target DLL:      STLink\ST-LINKIII-KEIL_SWO.dll V3.3.1.0
+Dialog DLL:      TCM.DLL V1.56.6.0
+ 
+<h2>Project:</h2>
+D:\MyProject\arm_keil\stm32f103\MDK-ARM\stm32f103.uvprojx
+Project File Date:  12/08/2025
+
+<h2>Output:</h2>
+*** Using Compiler 'V6.24', folder: 'D:\Software\Keil MDK\ARM\ARMCLANG\Bin'
+Build target 'stm32f103'
+../Core/Src/main.c(419): warning: format specifies type 'unsigned long' but the argument has type 'uint32_t' (aka 'unsigned int') [-Wformat]
+  419 |     printf("NDEF Message Found. Len: %lu bytes\r\n", msg_len);
+      |                                      ~~~             ^~~~~~~
+      |                                      %u
+../Core/Src/main.c(465): warning: format specifies type 'unsigned long' but the argument has type 'uint32_t' (aka 'unsigned int') [-Wformat]
+  464 |         printf("Record: TNF=%d, TypeLen=%d, PayloadLen=%lu, SR=%d, IL=%d\r\n", 
+      |                                                        ~~~
+      |                                                        %u
+  465 |                tnf, type_len, payload_len, sr, il);
+      |                               ^~~~~~~~~~~
+2 warnings generated.
+compiling main.c...
+linking...
+Program Size: Code=11272 RO-data=1040 RW-data=16 ZI-data=2152  
+FromELF: creating hex file...
+"stm32f103\stm32f103.axf" - 0 Error(s), 2 Warning(s).
+
+<h2>Software Packages used:</h2>
+
+Package Vendor: ARM
+                https://www.keil.com/pack/ARM.CMSIS.6.2.0.pack
+                ARM::CMSIS@6.2.0
+                CMSIS (Common Microcontroller Software Interface Standard)
+   * Component: CORE Version: 6.1.1
+
+Package Vendor: Keil
+                https://www.keil.com/pack/Keil.STM32F1xx_DFP.2.4.1.pack
+                Keil::STM32F1xx_DFP@2.4.1
+                STMicroelectronics STM32F1 Series Device Support, Drivers and Examples
+
+<h2>Collection of Component include folders:</h2>
+  ./RTE/_stm32f103
+  D:/Software/Keil MDK/Pack/ARM/CMSIS/6.2.0/CMSIS/Core/Include
+  D:/Software/Keil MDK/Pack/Keil/STM32F1xx_DFP/2.4.1/Device/Include
+
+<h2>Collection of Component Files used:</h2>
+
+   * Component: ARM::CMSIS:CORE@6.1.1
+      Include file:  CMSIS/Core/Include/tz_context.h
+Build Time Elapsed:  00:00:00
+</pre>
+</body>
+</html>
